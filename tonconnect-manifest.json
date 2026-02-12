@@ -1,0 +1,6 @@
+{
+  "url": "https://localhost:5173/vite-tonconnect",
+  "name": "Multi-User TON Room",
+
+  "description": "Многопользовательская комната с балансами в Toncoin и USDT"
+}
